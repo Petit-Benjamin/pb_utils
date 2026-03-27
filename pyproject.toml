@@ -1,0 +1,18 @@
+[project]
+name = "pb-utils"
+version = "0.1.0"
+description = "Utils functions for my projects"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+]
+
+[dependency-groups]
+checks = [
+    "pytest>=9.0.2",
+]
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api" 
